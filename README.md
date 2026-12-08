@@ -6,6 +6,4 @@
 
 <a href="https://github.com/Jinjer07/LiveWall"><img src="assets/project.svg" width="100%" alt="Featured project: LiveWall, live wallpapers for macOS"></a>
 
-<sub>Black hole art: <b>SINGULARITY</b> by Tekkusai (<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3466289597">Steam Workshop</a>)</sub>
-
 </div>
